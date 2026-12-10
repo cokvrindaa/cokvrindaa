@@ -13,7 +13,7 @@
 ###
 
 <h2 align="left">Tools, Language and Markup</h2>
-<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,php,react,cpp,figma,arduino,laravel">
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,php,react,cpp,figma,arduino,laravel,ts">
 
 
 <p align="left">
